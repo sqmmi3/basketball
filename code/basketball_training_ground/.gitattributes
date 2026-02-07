@@ -1,0 +1,4 @@
+code/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+code/**/*.ong filter=lfs diff=lfs merge=lfs -text
+code/**/*.png filter=lfs diff=lfs merge=lfs -text
+code/**/*.wav filter=lfs diff=lfs merge=lfs -text

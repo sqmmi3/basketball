@@ -1,0 +1,13 @@
+# Ignore Unity folders anywhere in the project
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild&[Rr]un/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Rr]ecordings/
+
+# Specific path to your basketball project folders
+code/basketball_training_ground/Library/
+code/basketball_training_ground/Temp/
+code/basketball_training_ground/Build&Run/
